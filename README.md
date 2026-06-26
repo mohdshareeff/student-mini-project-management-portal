@@ -58,8 +58,6 @@ The application enables users to create, update, delete, search, filter, and man
 
 ## 🏗️ Application Architecture
 
-## 🏗️ Application Architecture
-
 ```text
 +------------------+
 | React Frontend   |
