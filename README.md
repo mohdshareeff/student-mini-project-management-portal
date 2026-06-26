@@ -58,18 +58,27 @@ The application enables users to create, update, delete, search, filter, and man
 
 ## 🏗️ Application Architecture
 
+## 🏗️ Application Architecture
+
 ```text
-React (Frontend)
-        │
-      Axios
-        │
-Node.js + Express
-        │
-    MongoDB
-        │
-   REST API Response
-        │
- React User Interface
++------------------+
+| React Frontend   |
++------------------+
+         │
+         ▼
++------------------+
+| Axios REST API   |
++------------------+
+         │
+         ▼
++------------------+
+| Express Backend  |
++------------------+
+         │
+         ▼
++------------------+
+| MongoDB Database |
++------------------+
 ```
 
 ## 📁 Project Structure
