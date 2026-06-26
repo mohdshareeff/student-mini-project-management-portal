@@ -1,8 +1,6 @@
 # Student Mini Project Management Portal
 
-A modern full-stack task management application built using React, Vite, Tailwind CSS, Node.js, Express, and MongoDB.
-
-The application enables users to create, update, delete, search, filter, and manage tasks through a responsive dashboard with REST API integration.
+A full-stack task management application built using React, Node.js, Express.js, MongoDB, and Tailwind CSS. The application allows users to manage tasks efficiently through a responsive dashboard with real-time statistics, search, filtering, sorting, and dark mode support.
 
 ## Screenshots
 
